@@ -6,6 +6,32 @@
 
 ---
 
+### November 28, 2026 &bull; 16:30 CST
+#### Three New High-Speed Rail Lines Open in Anhui, Expanding Yangtze River Delta Network
+
+> **🇨🇳 官方通告原文 (Source Dispatch)**:  
+> 11月27日，安徽巢马、淮蚌、淮阜高铁开通运营，长三角铁路营业里程超1.58万公里，高铁里程突破8500公里，“轨道上的长三角”再添新动脉。
+
+**🇬🇧 Actionable Travel Intel**:  
+On November 27, the Chaoma, Huaibang, and Huaifu high-speed rail lines in Anhui Province entered operation. Total railway operating mileage in the Yangtze River Delta now exceeds 15,800 km, with high-speed rail mileage surpassing 8,500 km.
+
+> **Verified Source**: [China Railway Nanchang Group (南昌铁路, Sina Weibo)](https://weibo.com/1882716230/RttVUcuna)
+
+---
+
+### November 28, 2026 &bull; 15:00 CST
+#### Suzhou Opens Free Weekend Gull-Watching Shuttle Buses Around Lake Taihu
+
+> **🇨🇳 官方通告原文 (Source Dispatch)**:  
+> 11月21日，央视新闻“城市观鸟地图”系列报道，连续三篇聚焦苏州，从环太湖到环阳澄湖，再到沿江，一条串联城乡的观鸟路线，正在成为这个季节，最生动的生态注脚。 目前，光福屿见灯塔「有“鸥”公交接驳专线」已正式开通，于周末、节假日运营，覆盖观鸥、赏湖、人文打卡点，全程免费乘坐、招手即停！带你沉浸式打卡鸥影湖山美景，轻松解锁太湖秋冬限定浪漫。 ①有“鸥”公交接驳专线1 【往返路线】光福景区9号停车场（65路公交首末站）⇄ 新四军太湖游击支队纪念馆·屿见灯塔 【线路特色】招手即停，沿途均可挥手坐车 【发车时间】周末、节假日9:30-18:30（间隔：根据客流动态发车） ②有“鸥”公交接驳专线2 【往返路线】光福景区5号停车场（马刀湾停车场）⇄ 漫山渡码头/暮刻书坊 【发车时间】周末、节假日9:30-18:30（间隔：根据客流动态发车） ③有“鸥”公交接驳专线3 【往返路线】光福景区5号停车场（马刀湾停车场）⇄ 新四军太湖游击支队纪念馆·屿见灯塔 【发车时间】周末、节假日9:30-18:30（间隔：根据客流动态发车）
+
+**🇬🇧 Actionable Travel Intel**:  
+Suzhou has launched three free hail-and-ride shuttle bus lines (Yujian Lighthouse gull-watching shuttles) operating on weekends and public holidays from 09:30 to 18:30, with departures adjusted dynamically based on passenger flow. Line 1 runs between Guangfu Scenic Area Parking Lot 9 (Bus Route 65 terminus) and the New Fourth Army Taihu Guerrilla Memorial Hall / Yujian Lighthouse; Line 2 runs between Guangfu Scenic Area Parking Lot 5 (Madaowan) and Manshandu Pier / Muke Bookstore; Line 3 runs between Parking Lot 5 and Yujian Lighthouse.
+
+> **Verified Source**: [Suzhou Municipal Bureau of Culture, Radio, TV and Tourism (苏州文化旅游资讯, Sina Weibo)](https://weibo.com/2571243254/Rttlndtli)
+
+---
+
 ### November 27, 2026 &bull; 18:51 CST
 #### Jiangsu Launches Inbound Travel Card, Jeju Flights, and 28-Day Tax Refund Window
 

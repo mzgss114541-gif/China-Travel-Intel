@@ -6,6 +6,19 @@
 
 ---
 
+### November 28, 2026 &bull; 20:12 CST
+#### G318 Nyingchi Section Traffic Control: Daytime Alternating Pass, Nighttime Full Closure (Nov 30–Dec 15)
+
+> **🇨🇳 官方通告原文 (Source Dispatch)**:  
+> 来源： 林芝交警 作者： 发布时间： 2026-11-28 关于国道G318线K4154至K4159实施交通管制的通告 广大司乘朋友： 为保障2026年川藏铁路西藏段建设期配套公路保通保畅养护工程（养护工程类）第二标段组全一标段林芝片区工程顺利实施，进一步改善路面通行条件，有效防范施工期间道路交通事故，确保工程建设有序推进和过往车辆、行人通行安全，依据《中华人民共和国道路交通安全法》第三十九条规定，决定对施工涉及路段实行日间半封闭、夜间全封闭交通管制。现将有关事项通告如下： 一、管制路段 G318线K4154+500至K4159+500段全长5公里（铺设沥青路面） 二、管制时间 日间施工：2026年11月30日至12月15日，每日7时至19时，实施路面病害铣刨、基层修复作业； 夜间施工：2026年11月30日至12月15日，每日23时至次日6时，开展沥青路面铺设作业。 （共15天，遇恶劣天气致施工进度滞后管制期限顺延）。 三、交通管制方式 日间：实行半封闭两侧交替放行。 夜间：双向全幅封闭，禁止所有车辆、行人通行，封闭路段两端设置多层安全防护、警示及分流设施，安排专人值守，严禁车辆强行闯入施工区域；提前清理施工现场，恢复道路半幅通行，不影响日间正常交通秩序。 四、现场管制要求 （一）交通管制期间，所有过往驾乘人员须严格遵守《中华人民共和国道路交通安全法》及本通告相关规定，自觉服从现场施工管理人员的指挥，按照现场警示标志、指示牌有序通行，严禁强行超车、占道、抢行，严禁擅自进入封闭施工区域。 （二）过往车辆需减速慢行（限速30公里/小时），注意观察路面情况，避让施工车辆及作业人员，确保通行安全；大型车辆、超限超载车辆需提前规划出行时间，避开施工管制时段。 （三）管制期间，如遇送医、救援等紧急情况需通过管制路段的车辆，须第一时间与项目现场施工方负责人联系，说明情况后，在工作人员引导下优先通行。
+
+**🇬🇧 Actionable Travel Intel**:  
+From November 30 to December 15, 2026, a 5-kilometer section of National Highway G318 (K4154+500 to K4159+500) in Nyingchi will undergo road maintenance and asphalt paving (duration may be extended in severe weather). During daytime construction (07:00–19:00), alternating single-lane traffic will be permitted. During nighttime construction (23:00–06:00 the next day), the road will be fully closed in both directions to all vehicles and pedestrians. Vehicles passing through must slow to 30 km/h and follow on-site traffic personnel; emergency vehicles requiring passage must contact on-site construction supervisors.
+
+> **Verified Source**: [Tibet Department of Culture and Tourism (西藏自治区文化和旅游厅, Gov.cn)](https://wlt.xizang.gov.cn/xwzx_69/tzgg/202611/t20261128_571059.html)
+
+---
+
 ### November 27, 2026 &bull; 14:38 CST
 #### Qiongkushitai Village in Ili Remains Free to Enter; Check Winter Road Conditions
 

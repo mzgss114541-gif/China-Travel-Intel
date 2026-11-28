@@ -6,6 +6,19 @@
 
 ---
 
+### November 28, 2026 &bull; 16:23 CST
+#### Yongzhou Lingling Launches Free Tourist Shuttle Loop (Dec 1–20)
+
+> **🇨🇳 官方通告原文 (Source Dispatch)**:  
+> 【 省旅发大会将至，永州零陵区旅游公交12月1日-20日免费坐】第七届湖南旅游发展大会即将在永州举办，近日，永州零陵区宣布，12月1日至20日，零陵区将开通定制旅游公交，市民和游客可全程免费乘坐，乘车无需刷卡、投币，也无需出示任何凭证，乘客在沿线任一站点均可直接上车。 据了解，该线路为环形双向对开，每日7时至21时运行，沿途共设15个站点，方便市民、游客往返于蘋岛景区与城区各文旅景点之间。 线路以犁头咀为起终点，发车频次为15分钟一班。具体走向为：犁头咀—广丰路口—化工集团—思柳桥—零陵古城—朝阳公园—南津渡大桥南—大西门历史文化街区—零陵楼—区粮食局(永州市博物馆)—区政府—保险公司—建材市场—香樟绿城—春天广场—犁头咀。各站点具体位置以现场站牌标识为准。
+
+**🇬🇧 Actionable Travel Intel**:  
+From December 1 to December 20, 2026, Lingling District in Yongzhou (Hunan) will operate a free two-way loop tourist shuttle bus connecting Pingdao Scenic Area and urban cultural sites. Buses run daily from 07:00 to 21:00 at 15-minute intervals across 15 stops, starting and ending at Litoujui and passing Lingling Ancient City, Chaoyang Park, Daximen Historical and Cultural Block, Lingling Tower, and Yongzhou Museum. Passengers can board at any stop along the route without swiping a card, paying a fare, or presenting any credentials.
+
+> **Verified Source**: [Hunan Provincial Department of Culture and Tourism (文旅湖南, Sina Weibo)](https://weibo.com/2061840907/RttT4hQL8)
+
+---
+
 ### November 27, 2026 &bull; 12:59 CST
 #### Nanning Customs Enforcement Reminder: RMB 20,000 and USD 5,000 Cash Declaration Limits
 

@@ -6,6 +6,19 @@
 
 ---
 
+### November 28, 2026 &bull; 14:30 CST
+#### Beijing Ski Resorts Open for Winter Season with Free High-Speed Rail Shuttles
+
+> **🇨🇳 官方通告原文 (Source Dispatch)**:  
+> 就在今天！北京迎来了今冬热血的一波“开板潮”！雪质稳，滑着“不烧心”！怀北、石京龙、南山滑雪场今日开板，渔阳雪场昨日率先启滑，雪飞燕、云佛山也已提前营业，免费高铁接驳一次性就位，新手、单板玩家、滑雪大神，可以开启今年第一滑啦 今日集中开板！北京滑雪场“开板潮”来了——
+
+**🇬🇧 Actionable Travel Intel**:  
+Multiple ski resorts in Beijing have opened for the winter season: Huaibei, Shijinglong, and Nanshan ski resorts opened today, Yuyang Ski Resort opened yesterday, and Xuefeiyan and Yunfoshan ski resorts are already in operation. Free high-speed rail shuttle connections are available.
+
+> **Verified Source**: [Beijing Municipal Bureau of Culture and Tourism (文旅北京, Sina Weibo)](https://weibo.com/1936009361/Rtt9dtLOK)
+
+---
+
 ### November 27, 2026 &bull; 16:09 CST
 #### Changbaishan Airport Boarding Pass Perks Valid for Foreign Passport Holders
 
