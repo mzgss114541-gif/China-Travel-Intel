@@ -6,6 +6,32 @@
 
 ---
 
+### December 1, 2026 &bull; 18:26 CST
+#### Hefei–Bengbu High-Speed Rail Completes 350 km/h Safety Standard Testing
+
+> **🇨🇳 官方通告原文 (Source Dispatch)**:  
+> 【合蚌高铁安全标准示范线建设工程 动态检测拉通试验圆满成功】近期，合肥至蚌埠高速铁路（以下简称合蚌高铁）安全标准示范线建设工程动态检测拉通试验圆满成功，高速综合检测列车最高试验时速达385公里，各项设备指标表现良好。下一步，经验收评估后，复兴号动车组列车在合蚌高铁可常态化按时速350公里高标运行，沿线城市间时空距离将有效压缩，旅客出行体验进一步提升。 中国国家铁路集团有限公司充分借鉴近年来京津城际、京沪高铁、京广高铁、京哈高铁京沈段、沪昆高铁杭长段等实施安全标准示范线建设的成功经验，对合蚌高铁实施安全标准示范线建设工程。工程实施以来，国铁集团先后组织开展了轨道、桥梁、隧道、牵引供电、通信信号等设备设施的适应性整治和升级改造，完善了物防、技防、人防“三位一体”的高铁安全保障体系。为全面检验工程质量，11月份以来，国铁集团组织开展了动态检测工作，完成了动车组列车逐级提速测试和拉通试验，采用高速综合检测列车对合蚌高铁轨道、桥梁、通信、信号、接触网等基础设施进行了全面检测，对高速铁路各系统和整体性能按照时速350公里高标运行的要求，进行了科学验证。试验结果表明，各项指标均符合相关规定。 国铁集团在实施合蚌高铁安全标准示范线建设的同时，完善车站服务设备设施，结合全国铁路2027年一季度列车运行图编制，优化调整合蚌高铁列车开行方案，届时，部分城市间旅行时间将进一步压缩，高铁运营品质实现新的提升，为广大旅客创造更美好的出行体验。 合蚌高铁线路全长132公里，途经安徽合肥、淮南、蚌埠，北接京沪高铁，南连合福高铁等线路，干线地位十分重要。合蚌高铁目前常态化按时速300公里运行，始终保持安全稳定，受到广大旅客青睐。此次合蚌高铁建成安全标准示范线后，合肥至蚌埠间复兴号动车组列车可常态化按时速350公里高标运行，将进一步释放高铁路网整体效能，密切沿线城市间联系，为区域经济社会发展注入新动能。
+
+**🇬🇧 Actionable Travel Intel**:  
+The 132-km Hefei–Bengbu High-Speed Railway (passing through Hefei, Huainan, and Bengbu in Anhui) has completed dynamic testing at speeds up to 385 km/h. Following final acceptance and evaluation, Fuxing bullet trains will be able to operate regularly at 350 km/h (up from the current 300 km/h), with train schedules to be adjusted in Q1 2027.
+
+> **Verified Source**: [China Railway Taiyuan Group (中国铁路太原局, Sina Weibo)](https://weibo.com/1918830794/RtWYtCzaz)
+
+---
+
+### December 1, 2026 &bull; 10:00 CST
+#### Xiamen Opens Fujian's First Direct Passenger Flight to Africa
+
+> **🇨🇳 官方通告原文 (Source Dispatch)**:  
+> 11月28日傍晚，在厦门机场海关监管下，214名旅客搭乘MF807次航班从厦门高崎国际机场平稳起飞，前往埃塞俄比亚首都亚的斯亚贝巴，标志着福建首条直飞非洲的客运航线正式开通。为保障航线顺利开通，该关主动对接航司开展“一对一”指导，优化检疫流程，向旅客宣讲申报及禁限物品相关知识。
+
+**🇬🇧 Actionable Travel Intel**:  
+On November 28, flight MF807 departed Xiamen Gaoqi International Airport for Addis Ababa, Ethiopia, marking the launch of Fujian Province's first direct passenger air route to Africa.
+
+> **Verified Source**: [General Administration of Customs of China (海关发布, Sina Weibo)](https://weibo.com/5832321505/RtTF6AP6F)
+
+---
+
 ### November 28, 2026 &bull; 16:30 CST
 #### Three New High-Speed Rail Lines Open in Anhui, Expanding Yangtze River Delta Network
 

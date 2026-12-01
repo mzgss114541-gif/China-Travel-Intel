@@ -6,6 +6,58 @@
 
 ---
 
+### December 1, 2026 &bull; 13:00 CST
+#### Chengdu Railway Adds Trains Across Sichuan, Chongqing, and Guizhou (Dec 1–15)
+
+> **🇨🇳 官方通告原文 (Source Dispatch)**:  
+> 【中国铁路成都局集团有限公司关于2026年12月1日至15日加开部分列车的公告】 1.12月5日、6日贵阳北至遵义加开D9936次,贵阳北10:39开,遵义11:24到。 2.12月5日、6日遵义至贵阳北加开D9935次,遵义11:53开,贵阳北12:38到。 3.12月5日、6日贵阳北至重庆西加开D9938次,贵阳北13:39开,重庆西16:48到。 4.12月5日、6日重庆西至贵阳北加开D9937次,重庆西17:08开,贵阳北20:06到。 5.12月2日、9日成都南至西昌西加开C915次,成都南09:16开,西昌西12:50到。 6.12月2日、9日西昌西至成都南加开C916次,西昌西13:16开,成都南16:31到。 7.12月1日、6日重庆北至阆中加开C4033次,重庆北10:16开,阆中12:48到。 8.12月1日、6日阆中至成都东加开C4022/3次,阆中13:14开,成都东16:33到。 9.12月1日、6日成都东至阆中加开C4024/1次,成都东17:16开,阆中19:56到。 10.12月1日、6日成都东至广安南加开C4038次,成都东17:51开,广安南20:56到。 11.12月2日至7日广安南至成都东加开C4039次,广安南09:02开,成都东12:01到。 12.12月1日至15日成都龙泉驿至重庆北加开N1162次,成都龙泉驿08:18开,重庆北11:47到。 13.12月1日至15日重庆北至峨眉加开N1161次,重庆北12:50开,峨眉18:25到。 14.12月1日至15日峨眉至成都龙泉驿加开N1166次,峨眉20:27开,成都龙泉驿22:36到。 15.12月3日至6日重庆北至成都龙泉驿加开V4507次,重庆北07:24开,成都龙泉驿11:00到。 16.12月3日至6日成都龙泉驿至重庆北加开V4508次,成都龙泉驿12:00开,重庆北15:43到。 列车时刻请以12306官方网站查询为准。若有疑问,请致电铁路客服热线028-12306咨询。
+
+**🇬🇧 Actionable Travel Intel**:  
+From December 1 to 15, 2026, China Railway Chengdu Group is adding temporary trains on routes including Chengdu East–Langzhong, Chengdu East–Guang'an South, Chengdu South–Xichang West, Chengdu Longquanyi–Chongqing North–Emei, Guiyang North–Zunyi, and Guiyang North–Chongqing West. Check 12306 for exact schedules.
+
+> **Verified Source**: [China State Railway Group (中国铁路, Sina Weibo)](https://weibo.com/2549511007/RtUQ9xVh0)
+
+---
+
+### December 1, 2026 &bull; 09:00 CST
+#### Shaanxi Natural History Museum Temporarily Closes Main Halls Starting Dec 1
+
+> **🇨🇳 官方通告原文 (Source Dispatch)**:  
+> 📢通知： 12 月 1 日起，陕西自然博物馆 自然展馆&贝林展馆临时闭馆，穹幕影院暂停开放！ ✅园区停车场正常开放 ⏰恢复开放时间另行通知，出门前记得看公告，别跑空！
+
+**🇬🇧 Actionable Travel Intel**:  
+Starting December 1, the Nature Exhibition Hall, Behring Exhibition Hall, and Dome Theater at Shaanxi Natural History Museum (Xi'an) are temporarily closed until further notice. The museum parking lot remains open.
+
+> **Verified Source**: [Xi'an Municipal Bureau of Culture and Tourism (西安文旅, Sina Weibo)](https://weibo.com/2061858797/RtTgKi2nF)
+
+---
+
+### December 1, 2026 &bull; 08:30 CST
+#### Extra Trains Added for Huanglongjiuzhai, Shuangliu Airport, and Chongqing Routes (Dec 1–20)
+
+> **🇨🇳 官方通告原文 (Source Dispatch)**:  
+> 【中国铁路成都局集团有限公司关于2026年12月1日至20日加开部分列车的公告】1.12月1日至15日重庆北至石柱县加开D5154次,重庆北06:20开,石柱县07:46到。 2.12月1日至15日合川至石柱县加开D5156次,合川11:17开,石柱县12:46到。 3.12月1日至15日石柱县至合川加开D5155次,石柱县08:20开,合川09:48到。 4.12月1日至15日石柱县至重庆北加开D5157次,石柱县13:12开,重庆北14:44到。 5.12月1日至15日重庆北至丰都加开D5158次,重庆北15:30开,丰都16:38到。 6.12月1日至15日丰都至重庆北加开D5159次,丰都16:58开,重庆北18:04到。 7.12月4日至6日、11日至13日、18日至20日合川至重庆北加开D5164次,合川13:10开,重庆北13:35到。 8.12月4日至6日、11日至13日、18日至20日合川至重庆北加开D6152次,合川14:44开,重庆北15:09到。 9.12月4日至6日、11日至13日、18日至20日重庆北至合川加开D5163次,重庆北12:25开,合川12:50到。 10.12月4日至6日、11日至13日、18日至20日重庆北至合川加开D6125次,重庆北14:03开,合川14:28到。 11.12月4日至6日、11日至13日、18日至20日重庆北至遂宁加开D6151次,重庆北15:27开,遂宁16:45到。 12.12月4日至6日、11日至13日、18日至20日遂宁至重庆北加开D6156次,遂宁17:08开,重庆北18:42到。 13.12月4日至6日成都东至黄龙九寨加开C6362/3次,成都东08:12开,黄龙九寨10:01到。 14.12月4日至6日黄龙九寨至成都东加开C6364/1次,黄龙九寨16:25开,成都东18:07到。 15.12月4日至6日黄龙九寨至双流机场加开C6368/5次,黄龙九寨10:30开,双流机场12:46到。 16.12月4日至6日双流机场至黄龙九寨加开C6366/7次,双流机场13:19开,黄龙九寨15:52到。 17.12月4日至6日成都东至茂县加开C6352/3次,成都东18:33开,茂县19:32到。 列车时刻请以12306官方网站查询为准。若有疑问,请致电铁路客服热线028-12306咨询。
+
+**🇬🇧 Actionable Travel Intel**:  
+From December 1 to 20, 2026, China Railway Chengdu Group is adding temporary trains, including Dec 4–6 services between Chengdu East / Shuangliu Airport and Huanglongjiuzhai, Chengdu East–Maoxian, and Dec 1–20 services connecting Chongqing North with Shizhu, Hechuan, Fengdu, and Suining. Check 12306 for exact timetables.
+
+> **Verified Source**: [China Railway Hohhot Group (草原铁路, Sina Weibo)](https://weibo.com/1920077735/RtT4z0pih)
+
+---
+
+### December 1, 2026 &bull; 07:00 CST
+#### Heavy Snow and Blizzard Alert for Northern Xinjiang and Northeast China (Dec 1–3)
+
+> **🇨🇳 官方通告原文 (Source Dispatch)**:  
+> 2026年12月1日 星期二 ｜ 早安晨光 未来三天，新疆北部、内蒙古东北部、东北地区等地仍多雨雪天气，新疆北部局地有暴雪或大暴雪，需关注对交通出行、能源保供、农牧业、身体健康等影响。12月1日至2日，江南、华南等地部分地区有小到中雨，局地大雨，需关注对交通、旅游、城市运行等影响。重点天气预报：新疆仍有大范围降雪天气。 河面初冻，晨光微白。冰上风景虽好，不及岸上安稳。薄冰暗藏风险，切莫踏冰冒险。 早安~
+
+**🇬🇧 Actionable Travel Intel**:  
+Over the next three days (from Dec 1), northern Xinjiang, northeastern Inner Mongolia, and Northeast China will experience persistent rain and snow, with heavy snow or blizzards in parts of northern Xinjiang, affecting road and transport travel. Additionally, parts of Jiangnan and South China will see light-to-moderate rain (locally heavy) on Dec 1–2.
+
+> **Verified Source**: [Ministry of Emergency Management of the PRC (应急管理部, Sina Weibo)](https://weibo.com/5342220662/RtSu2gM9n)
+
+---
+
 ### November 28, 2026 &bull; 20:12 CST
 #### G318 Nyingchi Section Traffic Control: Daytime Alternating Pass, Nighttime Full Closure (Nov 30–Dec 15)
 

@@ -6,6 +6,19 @@
 
 ---
 
+### December 1, 2026 &bull; 09:23 CST
+#### 15th Guangzhou International Light Festival (Dec 4–14): Free Entry, Reservation Rules for Haixinsha
+
+> **🇨🇳 官方通告原文 (Source Dispatch)**:  
+> 📢广东文旅向您发出冬日光影邀约 第十五届广州国际灯光节 12月4日—14日 正式亮灯 主题「向光而行 花城新韵」 连续11天，免费看！ 海心沙主会场需实名预约入场 12月1日12:00 定好闹钟⏰ ✨精彩亮点抢先看！ 以「1+2+N」全域布局呈现 36组光影作品落地 海心沙核心岛、新中轴与一江两岸联动 广州塔、东塔、西塔三塔光影秀 全城多点亮灯！ 何镜堂院士团队的《岭南华章》巨型灯光长卷 将在海心沙主入口亮相 重点作品包括： 🫧《希望泡泡》：法国里昂灯光节经典作品，光点接力点亮，轻盈梦幻 🌳《共生之榕》：以声音感应灯光与鸟鸣音效，呈现人灯互动 🎠《氹氹转》：将红胶凳、鸡公榄、葵扇等岭南记忆化作旋转光影 🍒《摘荔枝》：以光线演绎荔枝从青涩到饱满的色彩变化 📲海心沙主会场预约指南 ⏰预约时间：12月1日12:00开放预约，约满即止 📱如何预约——见附图 🎫场次：每晚三场，每场限 12000人 ①18:30—19:30 ②19:45—20:45 ③21:00—22:00 🪪 入场凭证： 请携带预约时填写的证件原件，人证一致入场 *居民二代身份证、港澳居民来往内地通行证、台湾居民来往大陆通行证等有效证照 *外国友人预约：通过手机使用永久居留证进行预约，使用专用通道核验 🚪入口/出口 入口：天河区临江大道海心沙亚运公园3号桥，刷证进场 出口：按指引步行至海心沙亚运公园1号桥离场 ⚠温馨提示： -花城广场、一江两岸及分会场户外区域无需预约；仅海心沙主会场需预约 -1.4米以下儿童免预约，需已预约成功的家长陪同；1.4米以上按成人方式预约 -每个用户同一周期最多预约5个证件（含本人） -如无法到场，请于当天场次中午12点前取消，以免影响后续预约 📌具体信息请以官方预约平台发布为准，请文明观演、绿色出行 这个12月 广东文旅邀您走进光里 看见花城新韵，感受岭南活力！ 广州
+
+**🇬🇧 Actionable Travel Intel**:  
+The 15th Guangzhou International Light Festival runs December 4–14, 2026, with free admission. Outdoor areas at Huacheng Square and along the Pearl River require no reservation, while the Haixinsha main venue requires real-name booking (opened Dec 1 at 12:00; 3 nightly sessions at 18:30–19:30, 19:45–20:45, and 21:00–22:00, capped at 12,000 visitors per session). Foreign visitors can book by phone using a Permanent Residence ID card and enter via a dedicated verification lane; entry is via Haixinsha Asian Games Park Bridge 3 and exit via Bridge 1.
+
+> **Verified Source**: [Guangdong Provincial Department of Culture and Tourism (活力广东, Sina Weibo)](https://weibo.com/2880086884/RtTqgB3G8)
+
+---
+
 ### November 28, 2026 &bull; 16:23 CST
 #### Yongzhou Lingling Launches Free Tourist Shuttle Loop (Dec 1–20)
 

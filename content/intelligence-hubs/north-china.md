@@ -6,6 +6,45 @@
 
 ---
 
+### December 1, 2026 &bull; 14:27 CST
+#### Customs Reminder: Excess Gold and Gold Products Must Be Declared
+
+> **🇨🇳 官方通告原文 (Source Dispatch)**:  
+> 近日，北京海关所属首都机场海关旅检现场关员在对出境航班旅客行李进行监管时，发现一名选择“绿色通道”（无申报通道）通关的旅客行李过机图像存在异常。经关员开箱查验，在该旅客手提行李中查获黄金制品1件，净重1公斤。目前，该案件已移交缉私部门处理。黄金及其制品属于国家限制进出境物品。旅客超量携带黄金及其制品进出境，需如实向海关进行申报。
+
+**🇬🇧 Actionable Travel Intel**:  
+Beijing Capital Airport Customs recently intercepted 1 kg of undeclared gold items in the green (nothing-to-declare) channel. Customs reminds travelers that gold and gold products are restricted items for entry and exit, and passengers carrying quantities exceeding limits must declare them truthfully to Customs.
+
+> **Verified Source**: [General Administration of Customs of China (海关发布, Sina Weibo)](https://weibo.com/5832321505/RtVpK3OIP)
+
+---
+
+### December 1, 2026 &bull; 13:30 CST
+#### Xiong'an–Xinzhou High-Speed Rail Hebei Section Enters Joint Debugging
+
+> **🇨🇳 官方通告原文 (Source Dispatch)**:  
+> 11月30日9时10分，随着55032次检测列车从雄安站开出，河北雄安至山西忻州高速铁路河北段正式进入联调联试阶段。雄忻高铁东起雄安站，经河北省雄安新区、保定市至山西省忻州市，接入忻州西站，正线全长342公里，设计时速350公里。其中，河北段新建雄安城际、保定南、望都北、唐县、曲阳、阜平站6座车站。
+
+**🇬🇧 Actionable Travel Intel**:  
+On November 30, the Hebei section of the Xiong'an–Xinzhou High-Speed Railway officially entered joint debugging and testing. The 342-km line (350 km/h design speed) runs from Xiong'an Station through Baoding to Xinzhou West Station in Shanxi, with 6 new stations in Hebei: Xiong'an Intercity, Baoding South, Wangdu North, Tangxian, Quyang, and Fuping.
+
+> **Verified Source**: [China Railway Hohhot Group (草原铁路, Sina Weibo)](https://weibo.com/1920077735/RtV2kxXct)
+
+---
+
+### December 1, 2026 &bull; 07:00 CST
+#### Heavy Snow and Blizzard Alert for Northern Xinjiang and Northeast China (Dec 1–3)
+
+> **🇨🇳 官方通告原文 (Source Dispatch)**:  
+> 2026年12月1日 星期二 ｜ 早安晨光 未来三天，新疆北部、内蒙古东北部、东北地区等地仍多雨雪天气，新疆北部局地有暴雪或大暴雪，需关注对交通出行、能源保供、农牧业、身体健康等影响。12月1日至2日，江南、华南等地部分地区有小到中雨，局地大雨，需关注对交通、旅游、城市运行等影响。重点天气预报：新疆仍有大范围降雪天气。 河面初冻，晨光微白。冰上风景虽好，不及岸上安稳。薄冰暗藏风险，切莫踏冰冒险。 早安~
+
+**🇬🇧 Actionable Travel Intel**:  
+Over the next three days (from Dec 1), northern Xinjiang, northeastern Inner Mongolia, and Northeast China will experience persistent rain and snow, with heavy snow or blizzards in parts of northern Xinjiang, affecting road and transport travel. Additionally, parts of Jiangnan and South China will see light-to-moderate rain (locally heavy) on Dec 1–2.
+
+> **Verified Source**: [Ministry of Emergency Management of the PRC (应急管理部, Sina Weibo)](https://weibo.com/5342220662/RtSu2gM9n)
+
+---
+
 ### November 28, 2026 &bull; 14:30 CST
 #### Beijing Ski Resorts Open for Winter Season with Free High-Speed Rail Shuttles
 
