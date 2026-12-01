@@ -6,6 +6,19 @@
 
 ---
 
+### December 1, 2026 &bull; 16:39 CST
+#### China Extends 30-Day Unilateral Visa-Free Policy for 49 Countries Through December 31, 2028
+
+> **🇨🇳 官方通告原文 (Source Dispatch)**:  
+> 为持续便利中外人员往来，中方决定将对法国等49国单方面免签政策延期至2028年12月31日24时。上述国家持普通护照人员来华经商、旅游观光、探亲访友、交流访问、过境不超过30天，可免办签证入境。不符合免签条件人员仍需在入境前办妥来华签证。国家名单：法国、德国、西班牙、意大利、荷兰、瑞士、爱尔兰、匈牙利、奥地利、比利时、卢森堡、澳大利亚、新西兰、波兰、葡萄牙、希腊、塞浦路斯、斯洛文尼亚、斯洛伐克、挪威、芬兰、丹麦、冰岛、摩纳哥、列支敦士登、安道尔、韩国、保加利亚、罗马尼亚、克罗地亚、黑山、北马其顿、马耳他、爱沙尼亚、拉脱维亚、日本、巴西、阿根廷、智利、秘鲁、乌拉圭、沙特、阿曼、科威特、巴林、俄罗斯、瑞典、加拿大、英国。
+
+**🇬🇧 Actionable Travel Intel**:  
+China has extended its unilateral visa-free policy for 49 countries through 24:00 on December 31, 2028. Ordinary passport holders from these countries may enter China visa-free for up to 30 days for business, tourism, visiting family or friends, exchange visits, or transit. Those who do not meet the visa-free criteria must still obtain a Chinese visa before entry. Covered countries: France, Germany, Spain, Italy, Netherlands, Switzerland, Ireland, Hungary, Austria, Belgium, Luxembourg, Australia, New Zealand, Poland, Portugal, Greece, Cyprus, Slovenia, Slovakia, Norway, Finland, Denmark, Iceland, Monaco, Liechtenstein, Andorra, South Korea, Bulgaria, Romania, Croatia, Montenegro, North Macedonia, Malta, Estonia, Latvia, Japan, Brazil, Argentina, Chile, Peru, Uruguay, Saudi Arabia, Oman, Kuwait, Bahrain, Russia, Sweden, Canada, and the United Kingdom.
+
+> **Verified Source**: [Ministry of Foreign Affairs of China (中华人民共和国外交部)](https://www.mfa.gov.cn/)
+
+---
+
 ### November 16, 2026 &bull; 16:25 CST
 #### China Customs Issues Ebola Health Declaration Notice Effective November 18
 
