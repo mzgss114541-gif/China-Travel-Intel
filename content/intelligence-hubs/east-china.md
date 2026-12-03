@@ -6,6 +6,19 @@
 
 ---
 
+### December 3, 2026 &bull; 16:16 CST
+#### Weihai Issues Yellow Gale Warning and Heavy Rain Forecast for Dec 4–9
+
+> **🇨🇳 官方通告原文 (Source Dispatch)**:  
+> 威海市气象台2026年12月3日16时00分发布大风黄色预警和强 降雨预报：受地面气旋影响，4日夜间至6日，我市将有一次强降雨 和大风天气过程。预计4日夜间至5日傍晚，全市阴有中到大雨局部 暴雨，5日夜间至6日阴有小雨转多云；过程平均降雨量20～40毫米， 局部50毫米以上，强降雨主要集中在5日白天。5日白天至6日，东南 风转东北风，风力较大，最大风力各沿海海区7～8级阵风9级，内陆 6～7级阵风8～9级。此外，受冷空气影响，6日夜间至9日将有持续 性大风降温天气。请注意防范强降雨、大风和后期降温天气对交通 运输、海上生产、室外作业、农业生产等带来的不利影响。 风险提示： 1.政府及相关部门按照职责做好防大风、强降雨工作； 2.停止露天活动和高空等户外危险作业，危险地带人员和危房 居民尽量转到避风场所避风； 3.相关水域水上作业和过往船舶采取积极的应对措施，加固港 口设施，防止船舶走锚、搁浅和碰撞； 4.切断户外危险电源，妥善安置易受大风影响的室外物品，遮 盖建筑物资； 5.机场、高速公路等单位应当采取保障交通安全的措施。
+
+**🇬🇧 Actionable Travel Intel**:  
+Weihai Meteorological Observatory issued a Yellow Gale Warning and heavy rain forecast on December 3. From the night of December 4 to the evening of December 5, moderate to heavy rain (localized torrential rain, 20–40 mm average and over 50 mm locally) is expected, concentrated during the daytime on December 5, turning to light rain then cloudy from the night of December 5 to December 6. From December 5 daytime through December 6, winds will reach Force 7–8 (gusts Force 9) over coastal waters and Force 6–7 (gusts Force 8–9) inland, followed by sustained gale winds and temperature drops from the night of December 6 to December 9. Travelers should prepare for potential disruptions to transportation, airport and expressway operations, and outdoor activities.
+
+> **Verified Source**: [Weihai Municipal Bureau of Culture and Tourism (文旅威海, Sina Weibo)](https://weibo.com/2115352863/RueZ4nqqg)
+
+---
+
 ### December 1, 2026 &bull; 18:26 CST
 #### Hefei–Bengbu High-Speed Rail Completes 350 km/h Safety Standard Testing
 

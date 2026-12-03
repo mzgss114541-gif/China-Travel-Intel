@@ -6,6 +6,45 @@
 
 ---
 
+### December 3, 2026 &bull; 17:32 CST
+#### Shigatse Issues High-Wind and Icy-Road Travel Advisory for Dec 5–8
+
+> **🇨🇳 官方通告原文 (Source Dispatch)**:  
+> ⚠出行安全提示｜日喀则将迎来大风天气❄ 据市气象局预报，12 月 5 日傍晚 —8 日，我市大部出现 7 级左右大风，仲巴、萨嘎、定日、聂拉木等多地高海拔区域 8‑9 级大风，阵风可达 10‑12 级，沿雅鲁藏布江河谷局地有扬沙浮尘；南部局地有分散性小雪（雨）或雨夹雪，气温波动大。 👉温馨提醒广大游客： 高海拔路段易出现风雪、路面结冰，请密切关注气象、交通及景区公告，合理调整出行计划；户外出行远离广告牌、临时搭建物，注意防风防寒，谨慎驾驶，注意旅途安全。
+
+**🇬🇧 Actionable Travel Intel**:  
+From the evening of December 5 to December 8, Shigatse will experience Force 7 winds across most areas, reaching Force 8–9 with gusts of Force 10–12 in high-altitude areas including Zhongba, Saga, Tingri, and Nyalam, alongside localized blowing sand and dust along the Yarlung Tsangpo River valley and scattered light snow, rain, or sleet in southern areas. High-altitude road sections are prone to wind-blown snow and icy surfaces; travelers are advised to monitor weather, traffic, and scenic area notices, adjust itineraries accordingly, stay clear of billboards and temporary structures, dress warmly, and drive with caution.
+
+> **Verified Source**: [Shigatse Bureau of Culture and Tourism (文旅日喀则, Sina Weibo)](https://weibo.com/2257962015/Ruftyltfw)
+
+---
+
+### December 3, 2026 &bull; 13:41 CST
+#### Lhünzhub Mysterious Forest Scenic Area Winter Closure: Dec 10, 2026 – Apr 25, 2027
+
+> **🇨🇳 官方通告原文 (Source Dispatch)**:  
+> 来源： 林周之窗 作者： 发布时间： 2026-12-03 受冬季气候影响，气温持续走低，雨雪、霜冻天气多发，林周县边交林镇当杰村神秘树林景区内道路易湿滑结冰，林间通行安全风险较高。为筑牢安全防线，保障游客人身安全，同时做好景区生态植被保护与设施管护，神秘树林景区实施冬季季节性歇业闭园管理。相关事宜公告如下。 1 歇业时间>>> 2026年12月10日至2027年4月25日 2 运营安排>>> 歇业闭园期间，景区全面暂停对外开放，停止一切入园游览、拍照打卡、露营休憩、场地租赁等活动，不再接待任何游客及外来车辆入园。 3 相关须知>>> 闭园期间，严禁任何个人、团体私自进入景区林间、场地开展游玩、露营、徒步等活动，因私自入园引发的安全事故、纠纷及相关责任，由当事人自行承担。 请广大游客合理规划出行行程，避免跑空。 4 后续安排>>> 冬季歇业期间，将常态化开展景区生态养护、环境卫生整治、基础设施巡检维护、工作人员服务规范提升等工作。
+
+**🇬🇧 Actionable Travel Intel**:  
+Due to winter weather and icy road risks, the Mysterious Forest Scenic Area in Lhünzhub County (Linzhou) will close for the winter season from December 10, 2026 to April 25, 2027. During this period, all visitor entry, sightseeing, camping, and external vehicle access are suspended, and unauthorized entry into the forest area is strictly prohibited.
+
+> **Verified Source**: [Tibet Department of Culture and Tourism (西藏自治区文化和旅游厅, Gov.cn)](https://wlt.xizang.gov.cn/xwzx_69/tzgg/202612/t20261203_571905.html)
+
+---
+
+### December 3, 2026 &bull; 11:02 CST
+#### China-Laos Railway Operates 4 Daily Kunming–Vientiane Cross-Border Trains
+
+> **🇨🇳 官方通告原文 (Source Dispatch)**:  
+> 截至12月2日，中老铁路开通运营满五年，累计发送旅客超8200万人次、货物超9600万吨，运输安全保持稳定，“黄金大通道”辐射带动效应日益显现，为区域经济社会发展和中老命运共同体建设注入了强劲动能。 中老铁路开通运营五年来，中国国家铁路集团有限公司认真贯彻落实习近平总书记关于打造中老铁路黄金线路的重要指示批示精神，坚持高标准、可持续、惠民生，与老挝铁路部门密切协作，切实把中老铁路维护好、运营好，把沿线开发好、建设好，努力打造共建“一带一路”合作样板，客货运量逐年增长，服务品质显著提升，经济辐射带动效应不断增强，为服务两国民众便捷高效出行、畅通国内国际双循环、促进中老经济走廊建设发挥了积极作用，已成为中老两国人民的发展路、幸福路、友谊路。 加强客运组织，提升出行体验。中老两国铁路部门积极适应旅客日益增长的美好出行需求，科学分析客流变化，精准投放运力，丰富客运产品供给，提供安全、绿色、快捷、舒适的出行体验。中老铁路全线单月旅客发送量由开通初期的60万人次增至最高225万人次；国内段单日开行客车由8列增至最高86列，老挝段由4列增至最高18列。精心组织跨境旅客运输，中国昆明至老挝万象间国际旅客列车由开行之初的每日2列增至每日4列，最快9小时36分可达，每趟列车跨境席位由250个增至420个，磨憨铁路口岸旅客通关时间压缩至50分钟，“朝发夕至”成为跨境出行新常态。国际旅客列车开行以来，累计开行超4000列，运送来自120多个国家和地区的跨境旅客超99万人次。持续优化站车服务，深化“丝路·金花”“占芭花”等服务品牌和民族团结进步示范线创建，创新推出“一路咖香”中老铁路品牌咖啡，开行“星光·澜湄号”“象往号”等特色跨境旅游列车，让旅客出行体验更加美好。 优化物流服务，畅通经贸往来。中老两国铁路部门积极服务沿线产业发展和经贸交流，提升货物运输能力，打造现代物流产品，实施口岸扩能改造和智慧口岸建设，磨憨铁路口岸整体通关时间由开通初期的约40小时压缩至2至5小时，积极实施灵活浮动的市场化运价机制，推动货运量持续增长。中老铁路跨境货物列车日开行数量由开通初期的2列增至最高23列，列车牵引吨数由2000吨增至2800吨，磨万段货物列车运行时速由80公里提升至90公里，磨憨—磨丁口岸单日通行货物列车由2列增至最高26列。五年来，全线累计发送货物超9600万吨，开行国际货物列车超2.5万列，运送跨境货物超2200万吨，进出口货值突破1000亿元，进出口货物规模年均增长超24%。常态化开行昆明至万象最快26小时直达的“澜湄快线”国际货物列车，创新推出“澜湄快线+中欧班列”“沪滇·澜湄线”“京滇·澜湄线”等定制化跨境物流产品，经中老铁路衔接中欧班列，东南亚至欧洲铁路运输时间缩短至15天以内，为畅通国内国际双循环提供可靠运输支撑。目前，中老铁路跨境货物品类由开通初期的10余种扩展至4000余种，运输范围通达国内31个省（区、市）和老挝、泰国、越南、马来西亚、新加坡等25个国家和地区。 发挥辐射效应，赋能产业发展。中老铁路加速了人流、物流、资金流、信息流的流动，有力带动了沿线产业发展、旅游繁荣和民生改善，为区域经济发展提供了“新引擎”。世界银行相关报告显示，经由中老铁路，万象至昆明陆路运输成本下降40%至50%，老挝境内物流成本降低20%至40%，中老两国相关地方政府和企业依托中老铁路物流通道优势，规划建设了40多个产业物流园区，加快布局钢铁、有色金属、橡胶等区域性大宗商品集散中心，大力发展新能源电池、生物医药、新材料、先进制造等现代产业，区域经济活力和发展潜力显著增强。中老铁路开通以来，磨憨—磨丁经济合作区吸引了一批知名企业入驻，累计投资超125亿元，常住人口由2万人增至近5万人。中老铁路串联沿线560多个旅游景点，有力促进了“铁路＋文旅”深度融合发展，“坐着火车游老挝”“坐着火车游云南”成为跨境旅游新风尚，带动沿线景区、酒店、餐饮等消费增长超35%。中老铁路带动了货物装卸、物流、商贸等沿线相关企业、产业发展，老中铁路公司及物流、商贸等关联企业招聘老挝籍员工3500多人，创造间接就业机会11万余个，“中老铁路联通南亚东南亚减贫走廊”被中国国际扶贫中心、世界银行等机构联合举办的“全球减贫案例征集活动”评选为第六届全球最佳减贫案例。 强化日常运维，保障安全畅通。中老两国铁路部门强化人防物防技防措施，广泛采用卫星地图、无人机、远程等先进科技手段，充分运用检测机器人、大型养路机械等中国先进技术装备养护维修线路，强化基础设施巡查、检修和管理，深入开展防洪防汛等安全专项整治，保障了设备设施质量状态持续良好，经受住了繁忙客货运输和特大雨季、地震等自然灾害的严峻考验，实现安全生产超1800天、安全开行列车超20万列；加强老挝段制度建设，编制老挝语版铁路技术管理规章150余万字；大力培养老挝本土铁路人才，发挥中方师傅“传帮带”作用，中方先后派出1000余名管理和技术人员赴老挝帮助运维，累计培训老挝籍员工1540人次，30名老挝籍火车司机取得驾驶证、16人担任列车长，成为老挝第一代铁路技术人才；加强沿线生态保护，在野象活动频繁区段设置防护栅栏和野象专用通道，构建“物理隔离＋智能预警＋协同联动”防护体系，最大限度减少对亚洲象活动的干扰，实现人与自然和谐共生。 下一步，国铁集团将总结运用中老铁路开通运营五年来的运维经验，与老挝铁路部门强化务实合作，加强安全管理，提升运输能力和服务品质，做大做强中老铁路，促进区域高水平互联互通，更好地服务高质量共建“一带一路”和区域经济社会发展，造福中老两国和两国人民。
+
+**🇬🇧 Actionable Travel Intel**:  
+Marking five years of operation as of December 2, the China-Laos Railway operates 4 daily international passenger trains between Kunming and Vientiane (fastest journey 9 hours 36 minutes), with 420 cross-border seats per train and passenger customs clearance at Mohan Railway Port reduced to 50 minutes.
+
+> **Verified Source**: [China Railway Jinan Group (国铁济南局, Sina Weibo)](https://weibo.com/2531624267/RucVfAm1f)
+
+---
+
 ### December 1, 2026 &bull; 13:00 CST
 #### Chengdu Railway Adds Trains Across Sichuan, Chongqing, and Guizhou (Dec 1–15)
 

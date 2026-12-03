@@ -6,6 +6,45 @@
 
 ---
 
+### December 3, 2026 &bull; 17:43 CST
+#### Three Gorges Waterfall Scenic Area to Close for Upgrades Starting Dec 17
+
+> **🇨🇳 官方通告原文 (Source Dispatch)**:  
+> 12月2日，三峡大瀑布景区发布公告，自12月17日起，三峡大瀑布景区闭园提档升级，金狮洞景区正常开放。详情如下
+
+**🇬🇧 Actionable Travel Intel**:  
+According to an announcement issued on December 2, the Three Gorges Waterfall Scenic Area in Yichang will close starting December 17 for upgrade renovations. Jinshi Cave Scenic Area remains open as normal.
+
+> **Verified Source**: [Yichang Municipal Bureau of Culture and Tourism (宜昌文旅, Sina Weibo)](https://weibo.com/2140270927/Rufyg1M1g)
+
+---
+
+### December 3, 2026 &bull; 13:24 CST
+#### Temporary Traffic Controls at Nanning Daming Mountain Scenic Area on Dec 5
+
+> **🇨🇳 官方通告原文 (Source Dispatch)**:  
+> 【出游朋友请注意：12月5日南宁大明山景区，有临时交通管控措施！】
+
+**🇬🇧 Actionable Travel Intel**:  
+Temporary traffic control measures will be in effect at the Nanning Daming Mountain Scenic Area on December 5; the source announcement does not specify further details.
+
+> **Verified Source**: [Nanning Municipal Bureau of Culture and Tourism (南宁文旅, Sina Weibo)](https://weibo.com/1971263622/RudQZlT6G)
+
+---
+
+### December 3, 2026 &bull; 11:37 CST
+#### Changsha Meixihu City Island Closed for Lighting Repairs Dec 5–25
+
+> **🇨🇳 官方通告原文 (Source Dispatch)**:  
+> 灯光暂歇，静待焕新。梅溪湖城市岛将于12月5日—12月25日暂停开放，开展亮化设施全面修复，遇恶劣天气工期顺延。施工期间闭岛，暂不对外开放，短暂休整，静待灯光重新点亮城市岛。#长沙
+
+**🇬🇧 Actionable Travel Intel**:  
+Meixihu City Island in Changsha will be closed to the public from December 5 to December 25 for comprehensive lighting facility repairs, with the closure period subject to extension in case of inclement weather.
+
+> **Verified Source**: [Hunan Provincial Department of Culture and Tourism (文旅湖南, Sina Weibo)](https://weibo.com/2061840907/Rud9soPh4)
+
+---
+
 ### December 1, 2026 &bull; 09:23 CST
 #### 15th Guangzhou International Light Festival (Dec 4–14): Free Entry, Reservation Rules for Haixinsha
 
